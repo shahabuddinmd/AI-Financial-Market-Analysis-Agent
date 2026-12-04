@@ -57,4 +57,4 @@ Users can message any stock ticker (e.g., `AAPL`, `MSFT`, `NVDA`) via Telegram, 
 ### 👨‍💻 Built By
 **MD SHAHABUDDIN**  
 *AI Automation & Custom AI Agent Specialist*  
-[GitHub](https://github.com) | [LinkedIn](https://linkedin.com)
+[GitHub](https://github.com/shahabuddinmd) | [LinkedIn](https://www.linkedin.com/in/shahabuddin-md)
